@@ -16,6 +16,12 @@ const sizeStyles: Record<NonNullable<ButtonProps["size"]>, CSSProperties> = {
   lg: { padding: "0.75rem 1.5rem", fontSize: "1.125rem" },
 };
 
+/*
+ * Theme tokens are exposed as CSS custom properties. Consumers (or a theme
+ * stylesheet toggled for `prefers-color-scheme: dark`, `[data-theme="dark"]`,
+ * or `prefers-contrast: more`) override the variables; the fallbacks below are
+ * the light-theme defaults so the component renders correctly with no theme.
+ */
 const variantStyles: Record<NonNullable<ButtonProps["variant"]>, CSSProperties> = {
   primary: {
     background: "var(--ui-button-primary-bg, #2563eb)",
